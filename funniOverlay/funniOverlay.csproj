@@ -13,6 +13,20 @@
     <SupportedOSPlatformVersion>8.0</SupportedOSPlatformVersion>
   </PropertyGroup>
   <ItemGroup>
+    <None Remove="Content\spriteSheets\0whiteSkin.png" />
+    <None Remove="Content\spriteSheets\literallyjustasword.png" />
+    <None Remove="Content\spriteSheets\lizard-0.png" />
+    <None Remove="Content\spriteSheets\lizard-1.png" />
+    <None Remove="Content\spriteSheets\shotgungauntlets-1.png" />
+    <None Remove="Content\spriteSheets\shotgungauntlets.png" />
+    <None Remove="Content\spriteSheets\test.png" />
+    <None Remove="Content\spriteSheets\thehibachomagicmace-0.png" />
+    <None Remove="Content\spriteSheets\thehibachomagicmace-2.png" />
+    <None Remove="Content\spriteSheets\thehibachomagicmace.png" />
+    <None Remove="Content\spriteSheets\themightierpencil.png" />
+    <None Remove="Content\spriteSheets\weddingdress.png" />
+  </ItemGroup>
+  <ItemGroup>
     <PackageReference Include="Microsoft.AspNetCore.Http" Version="2.3.0" />
     <PackageReference Include="Microsoft.AspNetCore.Mvc.Core" Version="2.3.0" />
     <PackageReference Include="MonoGame.Framework.DesktopGL" Version="3.8.1.303" />

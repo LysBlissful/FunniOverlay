@@ -30,6 +30,12 @@ namespace funniOverlay
                 CommandText = "";
                 isValidCommand = true;
             }
+            else if (holder.Contains("duel"))
+            {
+                CommandName = "duel";
+                CommandText = "";
+                isValidCommand = true;
+            }
 
 
             return isValidCommand;
